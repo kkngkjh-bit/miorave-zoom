@@ -1,0 +1,80 @@
+{
+  "siteTitle": "ZOOM 노트",
+  "siteSubtitle": "매일 도움이 되는 생활 정보를 한곳에서",
+  "siteDescription": "ZOOM 노트는 생활 꿀팁·제도·IT·절약처럼 매일 도움이 되는 생활 정보를 알기 쉽게 정리해 전하는 생활·정보 종합 블로그입니다.",
+  "notice": {
+    "enabled": false,
+    "text": "",
+    "linkText": "",
+    "linkUrl": ""
+  },
+  "categories": [
+    "생활정보",
+    "IT·디지털",
+    "재테크·절약",
+    "정책·지원",
+    "건강·일상",
+    "리뷰·팁"
+  ],
+  "cta": {
+    "url": "",
+    "label": "",
+    "kicker": "",
+    "title": "",
+    "description": ""
+  },
+  "familySites": [
+    {
+      "name": "MIORAVE",
+      "tag": "종합 정보",
+      "desc": "생활정보·지원금 혜택 등 일상과 사업장에 필요한 정보를 정리한 정보 매거진입니다.",
+      "url": "https://miorave.com/",
+      "host": "miorave.com"
+    },
+    {
+      "name": "ONDO 온도",
+      "tag": "이사 · 생활",
+      "desc": "포장이사·용달과 생활 이야기를 다루는 사이트입니다.",
+      "url": "https://ondo.miorave.com/",
+      "host": "ondo.miorave.com"
+    },
+    {
+      "name": "ADGER",
+      "tag": "생활 정보",
+      "desc": "생활에 필요한 정보를 차분하게 정리한 글 아카이브입니다.",
+      "url": "https://adger.miorave.com/",
+      "host": "adger.miorave.com"
+    },
+    {
+      "name": "인사이트비츠",
+      "tag": "교육 · 생활 · 여행",
+      "desc": "교육·생활·여행 등 다양한 분야의 정보를 찾아 읽는 사이트입니다.",
+      "url": "https://insite.miorave.com/",
+      "host": "insite.miorave.com"
+    },
+    {
+      "name": "DAZOOM",
+      "tag": "생활 · 교육 · 여행",
+      "desc": "생활·교육·여행 등 필요한 정보를 주제별로 모아 읽는 사이트입니다.",
+      "url": "https://dazoom.miorave.com/",
+      "host": "dazoom.miorave.com"
+    },
+    {
+      "name": "NEXORA",
+      "tag": "생활 · 교육 · 비교 · 지원제도",
+      "desc": "생활·교육·비교·지원제도 등 필요한 정보를 주제별로 정리한 사이트입니다.",
+      "url": "https://nexora.miorave.com/",
+      "host": "nexora.miorave.com"
+    }
+  ],
+  "contactEmail": "kkngkjh@gmail.com",
+  "adsenseClient": "ca-pub-8848891411119519",
+  "github": {
+    "owner": "kkngkjh-bit",
+    "repo": "miorave-zoom",
+    "branches": [
+      "gh-pages",
+      "main"
+    ]
+  }
+}

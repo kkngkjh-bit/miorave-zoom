@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ZOOM 노트</title>
+    <link>https://zoom.miorave.com/</link>
+    <description>ZOOM 노트는 생활 꿀팁·제도·IT·절약처럼 매일 도움이 되는 생활 정보를 알기 쉽게 정리해 전하는 생활·정보 종합 블로그입니다.</description>
+    <language>ko</language>
+    <lastBuildDate>Sat, 26 Dec 2026 15:45:00 +0900</lastBuildDate>
+    <atom:link href="https://zoom.miorave.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>겨울철 난방비·전기요금 아끼는 생활 습관 8가지</title>
+      <link>https://zoom.miorave.com/posts/1/</link>
+      <guid isPermaLink="true">https://zoom.miorave.com/posts/1/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
+      <description>겨울철 난방비와 전기요금 부담을 줄이는 데 도움이 되는 실내 온도·환기·가전 사용 습관 8가지를 정리했습니다.</description>
+      <category>재테크·절약</category>
+      <category>겨울난방</category>
+      <category>난방비절약</category>
+      <category>전기요금절약</category>
+      <category>대기전력</category>
+      <category>생활꿀팁</category>
+    </item>
+  </channel>
+</rss>
